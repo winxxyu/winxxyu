@@ -2,7 +2,7 @@
 
 ## Hi there, I'm Wenxuan YU 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=1000&color=2563EB&center=true&vCenter=true&width=760&lines=Year-1+CS+%40+UNNC+%7C+Implementing+Deep+Learning+%26+PyTorch+from+scratch;Focused+on+Computer+Vision+%28ResNet%29%2C+LLMs+%28GPT%29+%26+Reproducible+ML" alt="Wenxuan YU - Year-1 CS @ UNNC | Deep Learning & PyTorch" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=1000&color=2563EB&center=true&vCenter=true&width=760&lines=Year-1+CS+%40+UNNC+%7C+Implementing+Deep+Learning+%26+PyTorch+from+scratch;Exploring+Computer+Vision%2C+LLMs%2C+Multimodal+AI+%26+Reproducible+ML" alt="Wenxuan YU - Year-1 CS @ UNNC | Deep Learning & PyTorch" />
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -29,6 +29,6 @@
 
 | Project | Focus | Key Highlights |
 | :--- | :--- | :--- |
-| **[spindle-fault-benchmark](https://github.com/winxxyu/spindle-fault-benchmark)** | Tabular ML *(Synthetic)* | Strict 8:1:1 zero-leakage protocol · 5 model families (LR / Poly / RF / XGBoost / PyTorch MLP) · physics-informed residual features & controlled ablations (**Test Macro-F1: `0.9427`**) |
+| **[spindle-fault-benchmark](https://github.com/winxxyu/spindle-fault-benchmark)** | Tabular ML *(Synthetic)* | Strict 8:1:1 zero-leakage protocol · 5 model families (LR / Poly / RF / XGBoost / PyTorch MLP) · domain-driven residual features & controlled ablations (**Test Macro-F1: `0.9427`**) |
 | **[mini-resnet-pytorch](https://github.com/winxxyu/mini-resnet-pytorch)** | Computer Vision | Native PyTorch `ResBlock` (`1×1` projection shortcut) & variable-depth Mini-ResNet (14L / 32L) on Fashion-MNIST · reproduces optimization degradation via controlled ablations (**32L ResNet Test Acc: `88.24%`**, **`+2.51%`** vs. 32L Plain) |
 | **[mini-gpt-pytorch](https://github.com/winxxyu/mini-gpt-pytorch)** | NLP / LLM | Native PyTorch Causal Self-Attention, Multi-Head & Pre-LN `TransformerBlock` · `1/√d_k` scaling & 3-way causal-mask leak verification · char-level Tiny Shakespeare generation (**Test Loss: `1.8964` · PPL: `6.66`**) |
