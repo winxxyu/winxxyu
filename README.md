@@ -2,7 +2,7 @@
 
 ## Hi there, I'm Wenxuan YU 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=1000&color=2563EB&center=true&vCenter=true&width=720&lines=First-Year+CS+Undergrad+%40+UNNC+%7C+PyTorch+%26+Deep+Learning;Building+Core+DL+Architectures+in+Native+PyTorch+%28ResNet+%26+GPT%29;Focused+on+Computer+Vision%2C+LLMs+%26+Reproducible+Experiments" alt="Wenxuan YU - First-Year CS Undergrad @ UNNC | PyTorch & Deep Learning" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=1000&color=2563EB&center=true&vCenter=true&width=760&lines=Year-1+CS+%40+UNNC+%7C+Implementing+Deep+Learning+%26+PyTorch+from+scratch;Focused+on+Computer+Vision+%28ResNet%29%2C+LLMs+%28GPT%29+%26+Reproducible+ML" alt="Wenxuan YU - Year-1 CS @ UNNC | Deep Learning & PyTorch" />
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
