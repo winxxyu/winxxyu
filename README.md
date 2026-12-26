@@ -29,6 +29,6 @@
 
 | Project | Focus | Key Highlights |
 | :--- | :--- | :--- |
-| **[spindle-fault-benchmark](https://github.com/winxxyu/spindle-fault-benchmark)** | Tabular ML *(Synthetic)* | Strict 8:1:1 zero-leakage protocol · 5 model families (LR / Poly / RF / XGBoost / PyTorch MLP) · domain-driven residual features & controlled ablations (**Test Macro-F1: `0.9427`**) |
-| **[mini-resnet-pytorch](https://github.com/winxxyu/mini-resnet-pytorch)** | Computer Vision | Native PyTorch `ResBlock` (`1×1` projection shortcut) & variable-depth Mini-ResNet (14L / 32L) on Fashion-MNIST · reproduces optimization degradation via controlled ablations (**32L ResNet Test Acc: `88.24%`**, **`+2.51%`** vs. 32L Plain) |
 | **[mini-gpt-pytorch](https://github.com/winxxyu/mini-gpt-pytorch)** | NLP / LLM | Native PyTorch Causal Self-Attention, Multi-Head & Pre-LN `TransformerBlock` · `1/√d_k` scaling & 3-way causal-mask leak verification · char-level Tiny Shakespeare generation (**Test Loss: `1.8964` · PPL: `6.66`**) |
+| **[mini-resnet-pytorch](https://github.com/winxxyu/mini-resnet-pytorch)** | Computer Vision | Native PyTorch `ResBlock` (`1×1` projection shortcut) & variable-depth Mini-ResNet (14L / 32L) on Fashion-MNIST · reproduces optimization degradation via controlled ablations (**32L ResNet Test Acc: `88.24%`**, **`+2.51%`** vs. 32L Plain) |
+| **[spindle-fault-benchmark](https://github.com/winxxyu/spindle-fault-benchmark)** | Tabular ML *(Synthetic)* | Strict 8:1:1 zero-leakage protocol · 5 model families (LR / Poly / RF / XGBoost / PyTorch MLP) · domain-driven residual features & controlled ablations (**Test Macro-F1: `0.9427`**) |
